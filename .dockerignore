@@ -1,0 +1,10 @@
+.git
+.gitignore
+.idea
+*.iml
+.smarttomcat
+target
+out
+.env
+.env.*
+*.log
